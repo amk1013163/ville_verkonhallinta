@@ -87,6 +87,10 @@ SNMP soveltuu hyvin osaksi nykyaikaista verkonhallintaa ja valvontaa, koska sen 
 
 SNMP:n avulla verkon ylläpitäjä voi seurata useita laitteita samasta paikasta. Kerättyjä tietoja voidaan käyttää esimerkiksi verkon tilan seuraamiseen ja ongelmien havaitsemiseen. SNMP sopii myös yhteen erilaisten valvontajärjestelmien kanssa, joten sitä voidaan käyttää osana suurempaa verkonvalvontakokonaisuutta.
 
+SNMP:n rajoituksena on esimerkiksi se, että kerättävät tiedot riippuvat laitteen SNMP-agentista ja sen tukemista MIB-tiedoista
+
+Opin, miten SNMP:tä käytetään verkkolaitteiden ja palvelimien tietojen keräämiseen. Opin myös asentamaan SNMP-agentin laitteille ja tekemään SNMP-kyselyitä Ansible-palvelimelta. Lisäksi opin käyttämään OID-tunnuksia esimerkiksi laitteen nimen, käyttöjärjestelmän ja käyttöajan hakemiseen.
+
 
 
 
