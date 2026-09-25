@@ -62,7 +62,7 @@ Rajapinnat löytyivät nimellä "lo" ja "eth0"
 
 
 
-  5. OID-ANALYYSI
+5. OID-ANALYYSI
 
 
 sysName.0	| Järjestelmän nimi |
@@ -81,7 +81,7 @@ ifOperStatus | Verkkorajapinnan toimintatila, esimerkiksi ylhäällä tai alhaal
 
 
 
- 6. POHDINTA
+6. POHDINTA
 
 SNMP:n avulla verkon laitteiden tietoja voidaan kerätä keskitetysti. Sen avulla voidaan esimerkiksi seurata laitteiden tilaa, käyttöaikaa ja verkkorajapintoja ilman, että jokaiselle laitteelle tarvitsee kirjautua erikseen.
 
