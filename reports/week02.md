@@ -83,7 +83,11 @@ ifOperStatus | Verkkorajapinnan toimintatila, esimerkiksi ylhäällä tai alhaal
 
 6. POHDINTA
 
-SNMP:n avulla verkon laitteiden tietoja voidaan kerätä keskitetysti. Sen avulla voidaan esimerkiksi seurata laitteiden tilaa, käyttöaikaa ja verkkorajapintoja ilman, että jokaiselle laitteelle tarvitsee kirjautua erikseen.
+SNMP soveltuu hyvin osaksi nykyaikaista verkonhallintaa ja valvontaa, koska sen avulla voidaan kerätä keskitetysti tietoa verkon laitteista ilman, että jokaiselle laitteelle tarvitsee kirjautua erikseen. 
 
-SNMP:llä voidaan kerätä esimerkiksi laitteen nimi, käyttöjärjestelmän tiedot, käyttöaika sekä verkkorajapintojen tietoja ja niiden toimintatiloja.
+SNMP:n avulla verkon ylläpitäjä voi seurata useita laitteita samasta paikasta. Kerättyjä tietoja voidaan käyttää esimerkiksi verkon tilan seuraamiseen ja ongelmien havaitsemiseen. SNMP sopii myös yhteen erilaisten valvontajärjestelmien kanssa, joten sitä voidaan käyttää osana suurempaa verkonvalvontakokonaisuutta.
+
+
+
+
 
