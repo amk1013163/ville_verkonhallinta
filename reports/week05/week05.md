@@ -2,14 +2,14 @@
 
 
 
-1. JOHDANTO
+# 1. JOHDANTO
 
 Tietoturva on tärkeä osa verkonhallintaa. Verkkoliikenteen analysoinnilla voidaan havaita epäilyttävää toimintaa, kuten porttiskannauksia. Lokit puolestaan auttavat selvittämään järjestelmän tapahtumia, virheitä ja mahdollisia tietoturvaongelmia.
 
 tehtävässä tutustuin tcpdump-työkaluun, Nmap-porttiskannaukseen, Wiresharkiin ja Linux-kontin lokitietoihin.
 
 
-2. KAAPPAUS
+# 2. KAAPPAUS
 
 Verkkoliikenne kerättiin tcpdumpilla web1-kontissa. Aluksi tehtävän ohjeessa mainittua eth1-verkkoliitäntää ei löytynyt, joten tarkistin käytettävissä olevat verkkoliitännät komennolla ip -br addr. Kontissa käytössä oleva verkkoliitäntä oli eth0.
 
@@ -54,7 +54,7 @@ Kaappaustiedosto kopioitiin web1-kontista Ubuntu ympäristön projektikansioon¨
 
 
 
-3. PORTTISKANNAUS
+# 3. PORTTISKANNAUS
 
 Porttiskannaus suoritettiin attacker-kontista komennolla:
 
@@ -68,7 +68,7 @@ SYN-paketti ilmaisee TCP-yhteyden muodostamisen aloitusyrityksen. Kohteen RST, A
 
 
 
-4. WIRESHARK
+# 4. WIRESHARK
 
 Kaappaustiedosto avattiin Wiresharkissa. 
 
@@ -80,7 +80,7 @@ Nmap skannasi kohteen 172.20.20.4 1000 tavallista TCP-porttia. Kaappauksen tulos
 Palvelin lähetti RST, ACK -vastauksia. Ne tarkoittavat tässä yhteydessä, että TCP-yhteys hylättiin eikä yhteyttä muodostettu. Nmapin tuloksen mukaan kaikki 1000 tarkastettua porttia olivat suljettuja.
 
 
-5. LOKI-ANALYYSI
+# 5. LOKI-ANALYYSI
 
 Lokitietoja tutkittiin web1-kontissa, seuraavilla komennoilla:
 
@@ -101,7 +101,7 @@ Lokien perusteella porttiskannausta tai siihen liittyviä kirjautumisyrityksiä 
 
 
 
-6. TURVALLISUUSARVIO
+# 6. TURVALLISUUSARVIO
 
 Mikä on turvallista: 
 - Nmap-skannauksessa kaikki 1000 tarkastettua TCP-porttia olivat suljettuja.
@@ -119,14 +119,13 @@ Porttiskannaus näkyi verkkoliikenteessä useina eri kohdeportteihin lähetettyi
 
 
 
-7. YHTEENVETO
+# 7. YHTEENVETO
 
-Opin käyttämään tcpdumpia verkkoliikenteen tallentamiseen, Nmapia porttiskannaukseen ja Wiresharkia pakettien analysointiin. Harjoituksen aikana havaitsin useita TCP-yhteyden aloitusyrityksiä eri portteihin sekä kohteen palauttamia RST, ACK -vastauksia.
+Opin käyttämään tcpdumpia verkkoliikenteen tallentamiseen, Nmapia porttiskannaukseen ja Wiresharkia pakettien analysointiin. Harjoituksen aikana havaitsin useita TCP yhteyden aloitusyrityksiä eri portteihin sekä kohteen palauttamia RST ja ACK vastauksia.
 
-Opin myös, että DNS- tai HTTP-pakettien puuttuminen yksittäisestä kaappauksesta ei tarkoita, ettei kyseistä liikennettä esiintyisi muualla. Lokianalyysissä havaitsin, että konttiympäristössä kaikkia tavallisia järjestelmälokeja ei välttämättä ole saatavilla.
+Opin myös, että DNS tai HTTP pakettien puuttuminen yksittäisestä kaappauksesta ei tarkoita, ettei kyseistä liikennettä esiintyisi muualla. Lokianalyysissä havaitsin, että konttiympäristössä kaikkia tavallisia järjestelmälokeja ei välttämättä ole saatavilla.
 
-Tehtävä osoitti, että tehokas tietoturvavalvonta edellyttää sekä verkkoliikenteen analysointia että riittävää lokitusta. Näiden yhdistäminen helpottaa epäilyttävän toiminnan havaitsemista ja tapahtumien selvittämistä.
-
+Tehtävä osoitti, että tehokas tietoturvavalvonta edellyttää sekä verkkoliikenteen analysointia että riittävää lokitusta. Näiden yhdistäminen voi helpottaa epäilyttävän toiminnan havannointia ja tapahtumien selvitystä.
 
 
 
